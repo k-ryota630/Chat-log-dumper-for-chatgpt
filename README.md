@@ -1,4 +1,4 @@
-# Web Log Dumper for ChatGPT 2026
+# Chat Log Dumper for ChatGPT 2026
 
 ウェブ版 ChatGPT の会話ページから、ユーザーとChatGPTの会話ログ上から順番に時系列順に見やすく抽出し、日時や元のURLをヘッダーに付加してMarkdownファイルとしてダンプするChrome拡張機能です。2026年12月31日に動作を確認していますが、今後仕様変更により使えなくなる恐れがあります。
 
